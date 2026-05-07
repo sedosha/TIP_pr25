@@ -1,0 +1,20 @@
+warning: both GOPATH and GOROOT are the same directory (/root/go); see https://go.dev/wiki/InstallTroubleshooting
+2026/05/07 12:18:56 server started on :8082
+2026/05/07 12:19:16 [CACHE MISS] key=tasks:task:1
+2026/05/07 12:19:16 [CACHE SET] key=tasks:task:1, ttl=2m27.042212488s
+2026/05/07 12:20:44 [CACHE HIT] key=tasks:task:1
+2026/05/07 12:21:53 [CACHE DELETE] key=tasks:task:1 (task updated)
+2026/05/07 12:22:48 [CACHE MISS] key=tasks:task:1
+2026/05/07 12:22:48 [CACHE SET] key=tasks:task:1, ttl=2m2.585784267s
+2026/05/07 12:23:17 [CACHE DELETE] key=tasks:task:1 (task deleted)
+2026/05/07 12:23:40 [CACHE MISS] key=tasks:task:1
+redis: 2026/05/07 12:26:21 pool.go:717: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:6379: connect: connection refused
+redis: 2026/05/07 12:26:21 pool.go:717: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:6379: connect: connection refused
+redis: 2026/05/07 12:26:22 pool.go:717: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:6379: connect: connection refused
+redis: 2026/05/07 12:26:22 pool.go:717: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:6379: connect: connection refused
+2026/05/07 12:26:22 [CACHE READ ERROR] key=tasks:task:2, err=dial tcp 127.0.0.1:6379: connect: connection refused
+redis: 2026/05/07 12:26:23 pool.go:717: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:6379: connect: connection refused
+redis: 2026/05/07 12:26:23 pool.go:717: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:6379: connect: connection refused
+redis: 2026/05/07 12:26:23 pool.go:717: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:6379: connect: connection refused
+redis: 2026/05/07 12:26:24 pool.go:717: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:6379: connect: connection refused
+2026/05/07 12:26:24 [CACHE SET ERROR] key=tasks:task:2, err=dial tcp 127.0.0.1:6379: connect: connection refused
